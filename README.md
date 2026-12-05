@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Senith Vijayantha, Software Engineer. Full-stack web applications, backend architecture, and the fundamentals underneath them." width="100%" />
+<img src="assets/banner.jepg" alt="Senith Vijayantha, Software Engineer. Full-stack web applications, backend architecture, and the fundamentals underneath them." width="100%" />
 
 <br />
 
